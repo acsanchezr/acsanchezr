@@ -1,7 +1,5 @@
 #### <p align="center">
-#### Hi! I'm Cecy ♡ I have a background in compsci and graphic design, and have a masters in sociology. I like to learn new things, and hope to develop useful resources on topics concerning tech and society (e.g., Human-Computer Interaction, Public Interest Technology)
-##### 🌱 Currently learning JavaScript
-##### 📫 You can reach me at acecysanchezr@gmail.com
+#### Hi, I'm Cecy ♡ I have a background in compsci and graphic design, and a masters in sociology. I like to write and learn new things.
 ##### ヽ(o´∀`)ﾉ♪♬
 
 <p align="center">
